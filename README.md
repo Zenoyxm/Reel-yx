@@ -2,7 +2,7 @@
 
 **非官方飞牛影视 Windows 桌面客户端。**
 
-当前版本：**v0.8.19**
+当前版本：**v0.8.20**
 
 [下载最新版本](https://github.com/Zenoyxm/Reel-yx/releases/latest)
 
@@ -10,7 +10,7 @@
 
 请到 [Releases](https://github.com/Zenoyxm/Reel-yx/releases/latest) 下载。
 
-- **推荐：`Reel-Setup-0.8.19-x64.exe`** —— 安装版，支持应用内更新。
+- **推荐：`Reel-Setup-0.8.20-x64.exe`** —— 安装版，支持应用内更新。
 - 安装包的 SHA-256 见 Releases 附件中的 `SHA256SUMS.txt`。
 
 目前只在 Windows 11 x64 上实际验证过，其他系统未测试。安装包没有做 Authenticode 代码签名，Windows SmartScreen 可能提示“未知发布者”或“Windows 已保护你的电脑”；确认文件来自本仓库 Releases 后，可选择“更多信息 → 仍要运行”。
@@ -49,7 +49,7 @@ Reel 是一个个人制作的、与飞牛（fnOS）官方无关的第三方客�
 
 - 暂时没有离线下载、画中画、跳过片头片尾、自动续链和切换其他播放源。直链过期后重新点播放即可。
 - 客户端会连接 Reel 自己的控制服务，用于设备授权、在线更新和错误上报。控制服务不可达时，客户端会在倒计时后进入保护锁，恢复连接后自动解锁。
-- “记住密码”使用 Windows 安全存储（DPAPI / Electron safeStorage），不以明文保存密码。
+- “记住密码”按服务器分别保存最新一次成功登录的账号密码（需勾选记住密码），使用 Windows 安全存储（DPAPI / Electron safeStorage），不以明文保存密码。
 - 错误报告在设置里可以关闭，关闭后不采集、不上传。开启时只记录 error/fatal 类型错误，写入和上传前会做脱敏处理。
 
 ## 说明
