@@ -2,7 +2,7 @@
 
 **非官方飞牛影视 Windows 桌面客户端。**
 
-当前版本：**v0.8.16**
+当前版本：**v0.8.17**
 
 [下载最新版本](https://github.com/Zenoyxm/Reel-yx/releases/latest)
 
@@ -10,7 +10,7 @@
 
 请到 [Releases](https://github.com/Zenoyxm/Reel-yx/releases/latest) 下载。
 
-- **推荐：`Reel-Setup-0.8.16-x64.exe`** —— 安装版，支持应用内更新。
+- **推荐：`Reel-Setup-0.8.17-x64.exe`** —— 安装版，支持应用内更新。
 - 安装包的 SHA-256 见 Releases 附件中的 `SHA256SUMS.txt`。
 
 目前只在 Windows 11 x64 上实际验证过，其他系统未测试。安装包没有做 Authenticode 代码签名，Windows SmartScreen 可能提示“未知发布者”或“Windows 已保护你的电脑”；确认文件来自本仓库 Releases 后，可选择“更多信息 → 仍要运行”。
