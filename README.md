@@ -2,7 +2,7 @@
 
 **非官方飞牛影视 Windows 桌面客户端。**
 
-当前版本：**v0.8.20**
+当前版本：**v0.8.21**
 
 [下载最新版本](https://github.com/Zenoyxm/Reel-yx/releases/latest)
 
@@ -10,7 +10,7 @@
 
 请到 [Releases](https://github.com/Zenoyxm/Reel-yx/releases/latest) 下载。
 
-- **推荐：`Reel-Setup-0.8.20-x64.exe`** —— 安装版，支持应用内更新。
+- **推荐：`Reel-Setup-0.8.21-x64.exe`** —— 安装版，支持应用内更新。
 - 安装包的 SHA-256 见 Releases 附件中的 `SHA256SUMS.txt`。
 
 目前只在 Windows 11 x64 上实际验证过，其他系统未测试。安装包没有做 Authenticode 代码签名，Windows SmartScreen 可能提示“未知发布者”或“Windows 已保护你的电脑”；确认文件来自本仓库 Releases 后，可选择“更多信息 → 仍要运行”。
@@ -28,6 +28,7 @@ Reel 是一个个人制作的、与飞牛（fnOS）官方无关的第三方客�
 - 未刮削的媒体库可以按文件夹逐层浏览，目录里的视频直接播放。
 - 内置 mpv 0.42.0（`gpu-next`），支持飞牛返回的 115 网盘原画直链和本地/NAS 原文件直读；NAS 不参与转码，由本机 mpv 硬解/软解。
 - 支持倍速、音量、全屏、自动连播，进度和收藏会写回飞牛账号。
+- “继续观看”里的剧集直接续播时会保留整季上下文，可切换选集、上一集/下一集，播完自动下一集。
 - 本地/NAS 与网盘直链均可切换全部音频轨和字幕；内嵌位图字幕（PGS/SUP）也支持。
 - 支持应用内更新。
 
